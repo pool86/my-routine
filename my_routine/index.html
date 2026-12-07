@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101116"><meta name="description" content="Sua rotina diária de treinos, alimentação e hidratação.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css"><title>MY ROUTINE</title>
+</head>
+<body>
+<header class="top">
+ <div><div class="eyebrow">SEU DIA, NO SEU RITMO</div><h1>MY <span>ROUTINE</span></h1></div>
+ <button id="notifyBtn" class="icon-btn" aria-label="Ativar notificações" title="Ativar notificações">♢</button>
+</header>
+<main>
+ <section class="hero panel">
+  <div><div class="eyebrow">HOJE</div><div id="dateText" class="date">--</div><div id="greeting" class="greeting">Vamos manter a constância.</div></div>
+  <div class="clock-wrap"><div id="clock" class="clock">07:00</div><div class="clock-label">HORÁRIO ATUAL</div></div>
+ </section>
+ <section class="stats">
+  <div class="stat panel"><span class="stat-icon">✓</span><strong id="doneCount">0/0</strong><small>concluídos hoje</small></div>
+  <div class="stat panel"><span class="stat-icon">💧</span><strong id="waterCount">0</strong><small>copos de água</small></div>
+  <div class="stat panel"><span class="stat-icon">⚡</span><strong id="workoutStatus">—</strong><small>treino de hoje</small></div>
+ </section>
+ <section class="section">
+  <div class="section-head"><div><div class="eyebrow">PLANEJAMENTO</div><h2>Agenda de hoje</h2></div><span id="dayName" class="pill">—</span></div>
+  <div id="agenda" class="agenda"></div>
+ </section>
+ <section class="section">
+  <div class="section-head"><div><div class="eyebrow">SEU PROGRAMA</div><h2>Ficha de treino</h2></div></div>
+  <div id="workout" class="workout panel"></div>
+ </section>
+ <section class="section">
+  <div class="section-head"><div><div class="eyebrow">HIDRATAÇÃO</div><h2>Água ao longo do dia</h2></div><span class="pill">Meta flexível</span></div>
+  <div class="water panel"><div><strong id="waterBig">0</strong><span> copos registrados</span><p>Use como lembrete para beber água regularmente, sem precisar forçar uma quantidade.</p></div><div class="water-actions"><button id="waterMinus" class="round">−</button><button id="waterPlus" class="round plus">+</button></div></div>
+ </section>
+ <section class="section">
+  <div class="section-head"><div><div class="eyebrow">CONSISTÊNCIA</div><h2>Semana de treino</h2></div></div>
+  <div class="week panel" id="week"></div>
+ </section>
+ <footer>MY ROUTINE <span>•</span> Seus dados ficam salvos neste aparelho.</footer>
+</main>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
